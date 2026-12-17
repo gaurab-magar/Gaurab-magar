@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Gaurab Magar 👋
 
-<!--
-**gaurab-magar/Gaurab-magar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer moving into **Cloud Security**, based in Germany.
 
-Here are some ideas to get you started:
+## What I work with
+React · Node.js · Express · MongoDB · JavaScript · Git
+Learning: AWS · Linux · Networking · Application Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+- **MERN_STACK** - [one line about what it does]
+- **portfolio** - [one line about what it does]
+
+## Connect
+LinkedIn:(https://www.linkedin.com/in/gaurab-magar-43a1aa248/)
+Email:(mailto:gdikshan10@gmail.com)
